@@ -1,0 +1,6 @@
+# Publish only the app downloads and repository metadata.
+/*
+!/.gitignore
+!/README.md
+!/Oxford.apk
+!/Oxford-macOS.zip
